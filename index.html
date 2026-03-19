@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barberia Noir</title>
+  <meta
+    name="description"
+    content="Landing premium para barberia masculina con estetica dark luxury y glassmorphism futurista."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <script>
+    try {
+      if (localStorage.getItem("barberia-noir-mode") === "performance") {
+        document.documentElement.classList.add("performance-mode");
+      }
+    } catch (error) {}
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Ambient layers -->
+    <div class="ambient ambient-left" aria-hidden="true" data-parallax="-0.04" data-parallax-x="-0.01"></div>
+    <div class="ambient ambient-right" aria-hidden="true" data-parallax="0.05" data-parallax-x="0.01"></div>
+    <div class="float-sphere sphere-one" aria-hidden="true" data-parallax="0.07" data-parallax-x="-0.02"></div>
+    <div class="float-sphere sphere-two" aria-hidden="true" data-parallax="-0.06" data-parallax-x="0.015"></div>
+    <div class="float-sphere sphere-three" aria-hidden="true" data-parallax="0.04" data-parallax-x="0.01"></div>
+
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+      <nav class="navbar container" aria-label="Principal">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">
+          <span class="brand-mark">BN</span>
+          <span class="brand-copy">
+            <strong>Barberia Noir</strong>
+            <small>Precision Grooming</small>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="navbar-actions">
+          <div class="nav-group" id="nav-links">
+            <a href="#servicios">Servicios</a>
+            <a href="#estilo">Marca</a>
+            <a href="#destacados">Galeria</a>
+            <a href="#contacto">Contacto</a>
+            <a class="nav-cta" href="#reservas">Reservar</a>
+          </div>
+
+          <button
+            class="mode-toggle"
+            type="button"
+            data-mode-toggle
+            aria-pressed="false"
+            aria-label="Cambiar entre modo premium y modo rendimiento"
+          >
+            <span class="mode-toggle-copy">
+              <strong data-mode-label>Modo Premium</strong>
+              <small data-mode-hint>Vista completa</small>
+            </span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-carousel" data-carousel style="--carousel-progress: 0.3333;">
+          <div class="hero-slides">
+            <article class="hero-slide is-active" data-carousel-slide aria-hidden="false">
+              <div class="hero-grid">
+                <div class="hero-copy">
+                  <div class="hero-copy-shell">
+                    <span class="hero-accent-line" aria-hidden="true"></span>
+                    <p class="eyebrow">Dark luxury x future craft</p>
+                    <h1>Tu imagen entra. Tu presencia sale.</h1>
+                    <p class="hero-text">
+                      Una barberia de precision cinematica donde el corte, la barba y el
+                      ritual visual se sienten limpios, serios y completamente premium.
+                    </p>
+
+                    <div class="hero-actions">
+                      <a class="hero-cta hero-cta-primary" href="#reservas">Reservar cita</a>
+                      <a class="hero-cta hero-cta-secondary" href="#estilo">Ver concepto</a>
+                    </div>
+
+                    <dl class="hero-stats" aria-label="Indicadores principales">
+                      <div class="hero-stat">
+                        <dt>12+</dt>
+                        <dd>Anos de oficio</dd>
+                      </div>
+                      <div class="hero-stat">
+                        <dt>4.9</dt>
+                        <dd>Resena promedio</dd>
+                      </div>
+                      <div class="hero-stat">
+                        <dt>8k</dt>
+                        <dd>Clientes atendidos</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </div>
+
+                <div class="hero-visual">
+                  <figure class="hero-media">
+                    <div class="hero-image-shell">
+                      <span class="hero-image-accent"></span>
+                      <img
+                        src="assets/hero-barber.svg"
+                        alt="Retrato editorial monocromatico de un barbero premium"
+                      >
+                    </div>
+
+                    <div class="hero-chip">
+                      <span>Signature Grooming</span>
+                      <strong>High contrast ritual</strong>
+                    </div>
+
+                    <figcaption class="hero-caption">
+                      <strong>Editorial precision</strong>
+                      <span>Acabado exacto, atmosfera sobria, presencia controlada.</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </article>
+
+            <article class="hero-slide" data-carousel-slide aria-hidden="true">
+              <div class="hero-grid">
+                <div class="hero-copy">
+                  <div class="hero-copy-shell">
+                    <span class="hero-accent-line" aria-hidden="true"></span>
+                    <p class="eyebrow">Precision face architecture</p>
+                    <h1>Corte, barba y contorno con lectura exacta.</h1>
+                    <p class="hero-text">
+                      Cada transicion se disena para reforzar estructura facial, limpiar
+                      volumen y dejar una presencia nitida, ejecutiva y de largo recorrido.
+                    </p>
+
+                    <div class="hero-actions">
+                      <a class="hero-cta hero-cta-primary" href="#servicios">Explorar servicios</a>
+                      <a class="hero-cta hero-cta-secondary" href="#destacados">Ver looks</a>
+                    </div>
+
+                    <dl class="hero-stats" aria-label="Indicadores principales">
+                      <div class="hero-stat">
+                        <dt>40m</dt>
+                        <dd>Sesion promedio</dd>
+                      </div>
+                      <div class="hero-stat">
+                        <dt>96%</dt>
+                        <dd>Clientes recurrentes</dd>
+                      </div>
+                      <div class="hero-stat">
+                        <dt>3</dt>
+                        <dd>Fases de acabado</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </div>
+
+                <div class="hero-visual">
+                  <figure class="hero-media">
+                    <div class="hero-image-shell">
+                      <span class="hero-image-accent"></span>
+                      <img
+                        src="assets/gallery-cut-01.svg"
+                        alt="Retrato editorial de corte premium con fade y barba definida"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </div>
+
+                    <div class="hero-chip">
+                      <span>Face Structure</span>
+                      <strong>Clean contour discipline</strong>
+                    </div>
+
+                    <figcaption class="hero-caption">
+                      <strong>Contrast control</strong>
+                      <span>Fade estructurado, mandibula limpia y textura de maxima precision.</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </article>
+
+            <article class="hero-slide" data-carousel-slide aria-hidden="true">
+              <div class="hero-grid">
+                <div class="hero-copy">
+                  <div class="hero-copy-shell">
+                    <span class="hero-accent-line" aria-hidden="true"></span>
+                    <p class="eyebrow">Private lounge access</p>
+                    <h1>Un estudio sobrio para decisiones sin ruido.</h1>
+                    <p class="hero-text">
+                      El entorno, la agenda y el servicio se mueven con el mismo criterio:
+                      silencio visual, control tecnico y una experiencia de una sola toma.
+                    </p>
+
+                    <div class="hero-actions">
+                      <a class="hero-cta hero-cta-primary" href="#contacto">Solicitar horario</a>
+                      <a class="hero-cta hero-cta-secondary" href="#reservas">Ver lounge</a>
+                    </div>
+
+                    <dl class="hero-stats" aria-label="Indicadores principales">
+                      <div class="hero-stat">
+                        <dt>6</dt>
+                        <dd>Cupos diarios</dd>
+                      </div>
+                      <div class="hero-stat">
+                        <dt>1:1</dt>
+                        <dd>Sesion privada</dd>
+                      </div>
+                      <div class="hero-stat">
+                        <dt>21:00</dt>
+                        <dd>Cierre premium</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </div>
+
+                <div class="hero-visual">
+                  <figure class="hero-media">
+                    <div class="hero-image-shell">
+                      <span class="hero-image-accent"></span>
+                      <img
+                        src="assets/gallery-lounge-03.svg"
+                        alt="Interior de lounge de barberia premium con ambiente sobrio"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </div>
+
+                    <div class="hero-chip">
+                      <span>Private Session</span>
+                      <strong>Quiet authority room</strong>
+                    </div>
+
+                    <figcaption class="hero-caption">
+                      <strong>Lounge atmosphere</strong>
+                      <span>Luz controlada, materiales oscuros y una experiencia sin interrupciones.</span>
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="hero-carousel-footer">
+            <div class="hero-carousel-meter">
+              <div class="hero-carousel-status" aria-live="polite">
+                <span data-carousel-current>01</span>
+                <span>/</span>
+                <span data-carousel-total>03</span>
+              </div>
+              <div class="hero-carousel-track" aria-hidden="true">
+                <span></span>
+              </div>
+            </div>
+
+            <div class="hero-carousel-nav">
+              <button class="hero-carousel-arrow" type="button" data-carousel-prev aria-label="Slide anterior">
+                Prev
+              </button>
+              <div class="hero-carousel-dots" role="tablist" aria-label="Hero slides">
+                <button class="hero-carousel-dot is-active" type="button" data-carousel-dot="0" aria-label="Ir al slide 1" aria-pressed="true"></button>
+                <button class="hero-carousel-dot" type="button" data-carousel-dot="1" aria-label="Ir al slide 2" aria-pressed="false"></button>
+                <button class="hero-carousel-dot" type="button" data-carousel-dot="2" aria-label="Ir al slide 3" aria-pressed="false"></button>
+              </div>
+              <button class="hero-carousel-arrow" type="button" data-carousel-next aria-label="Slide siguiente">
+                Next
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brand intro -->
+      <section class="intro-section" id="estilo">
+        <div class="container intro-shell">
+          <div class="section-heading">
+            <p class="section-kicker">Marca / Metodo</p>
+            <h2>Una firma de caracter, no una barberia de paso.</h2>
+          </div>
+
+          <div class="intro-grid">
+            <article class="intro-card intro-card-value">
+              <span class="intro-card-index">01</span>
+              <p class="intro-card-label">Declaracion de valor</p>
+              <h3>Convertimos rutina en una experiencia precisa, sobria y memorable.</h3>
+              <p>
+                Cada detalle esta construido para proyectar control: diagnostico,
+                tecnica, ambiente, acabado y presencia final. Nada sobra. Todo tiene
+                una razon visual y funcional.
+              </p>
+            </article>
+
+            <article class="intro-card intro-card-metrics">
+              <span class="intro-card-index">02</span>
+              <p class="intro-card-label">Logros medibles</p>
+              <div class="intro-metric-list" aria-label="Metricas de marca">
+                <div class="intro-metric">
+                  <strong>95%</strong>
+                  <span>Retencion de clientes recurrentes</span>
+                </div>
+                <div class="intro-metric">
+                  <strong>18</strong>
+                  <span>Looks editoriales desarrollados por temporada</span>
+                </div>
+                <div class="intro-metric">
+                  <strong>24h</strong>
+                  <span>Agenda optimizada con confirmacion clara y directa</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="intro-card intro-card-story">
+              <span class="intro-card-index">03</span>
+              <p class="intro-card-label">Mini descripcion</p>
+              <p class="intro-story-lead">
+                Barberia Noir mezcla oficio clasico, lectura facial y una direccion
+                visual contemporanea.
+              </p>
+              <p>
+                El resultado es una marca masculina, silenciosa y tecnologica que se
+                percibe exclusiva sin caer en exceso ornamental.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="services-section" id="servicios">
+        <div class="container services-shell">
+          <div class="section-heading services-heading">
+            <p class="section-kicker">Servicios / Especialidad</p>
+            <h2>Tecnica premium para imagen masculina de alta precision.</h2>
+            <p class="services-intro">
+              Un menu corto, claro y especializado. Cada servicio esta disenado para
+              verse editorial, ejecutarse con metodo y sostener una presencia limpia.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M16 10L32 38" />
+                  <path d="M32 10L16 38" />
+                  <circle cx="15" cy="12" r="3.5" />
+                  <circle cx="33" cy="12" r="3.5" />
+                  <path d="M21 19L10 30" />
+                  <path d="M27 19L38 30" />
+                </svg>
+              </span>
+              <p class="service-eyebrow">Signature Cut</p>
+              <h3>Corte de autor</h3>
+              <p>
+                Estructura personalizada segun rostro, densidad y direccion natural
+                del cabello para un acabado limpio y dominante.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M12 16H29C34.523 16 39 20.477 39 26V26C39 31.523 34.523 36 29 36H18" />
+                  <path d="M12 16V32" />
+                  <path d="M12 32H20" />
+                  <path d="M18 12V20" />
+                  <path d="M18 28V36" />
+                </svg>
+              </span>
+              <p class="service-eyebrow">Beard Design</p>
+              <h3>Arquitectura de barba</h3>
+              <p>
+                Definicion de volumen, contornos y transiciones para reforzar mandibula,
+                perfil y equilibrio general del rostro.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M14 14H34" />
+                  <path d="M18 14V30" />
+                  <path d="M24 14V34" />
+                  <path d="M30 14V28" />
+                  <path d="M14 34H34" />
+                  <path d="M16 38H32" />
+                </svg>
+              </span>
+              <p class="service-eyebrow">Skin Fade</p>
+              <h3>Fade de precision</h3>
+              <p>
+                Degradados exactos con lectura milimetrica de nuca y laterales para
+                un resultado nitido, sobrio y duradero.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M14 16H28L34 24L28 32H14L20 24L14 16Z" />
+                  <path d="M34 24H40" />
+                  <path d="M20 20H28" />
+                  <path d="M20 28H28" />
+                </svg>
+              </span>
+              <p class="service-eyebrow">Razor Ritual</p>
+              <h3>Afeitado ceremonial</h3>
+              <p>
+                Toalla caliente, preparacion de piel y navaja controlada para una
+                sensacion clasica con terminacion impecable.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M14 34L24 14L34 34" />
+                  <path d="M18 27H30" />
+                  <path d="M24 14V38" />
+                </svg>
+              </span>
+              <p class="service-eyebrow">Image Direction</p>
+              <h3>Asesoria de estilo</h3>
+              <p>
+                Recomendacion de corte, barba y frecuencia de mantenimiento para
+                construir una imagen coherente y ejecutiva.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M16 14H32" />
+                  <path d="M16 24H32" />
+                  <path d="M16 34H26" />
+                  <path d="M32 14V34" />
+                  <path d="M24 14V24" />
+                </svg>
+              </span>
+              <p class="service-eyebrow">Executive Ritual</p>
+              <h3>Paquete ejecutivo</h3>
+              <p>
+                Corte, barba y ajuste de detalles en una sesion optimizada para
+                mantener presencia impecable sin perder tiempo.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Impact banner -->
+      <section class="impact-section" id="reservas">
+        <div class="container">
+          <figure class="impact-banner">
+            <img
+              class="impact-image"
+              src="assets/barbershop-lounge.svg"
+              alt="Interior premium de barberia con espejos, sillon central y atmosfera de estudio oscuro"
+              loading="lazy"
+              decoding="async"
+            >
+
+            <div class="impact-panel">
+              <p class="section-kicker">Private Lounge Session</p>
+              <h2>Una sala exclusiva para verse impecable sin ruido ni exceso.</h2>
+              <p class="impact-copy">
+                Reservas tratadas con agenda controlada, ambiente sobrio y una
+                experiencia de estudio pensada para entrar, decidir y salir con
+                presencia absoluta.
+              </p>
+
+              <div class="impact-actions">
+                <a class="hero-cta hero-cta-primary" href="#contacto">Solicitar horario</a>
+                <p class="impact-authority">
+                  Atencion por bloques curados, sin saturacion de agenda.
+                </p>
+              </div>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="gallery-section" id="destacados">
+        <div class="container gallery-shell">
+          <div class="section-heading gallery-heading">
+            <p class="section-kicker">Galeria / Destacados</p>
+            <h2>Un mini portafolio visual con atmosfera oscura y lectura editorial.</h2>
+            <p class="services-intro">
+              Seleccion curada de looks, ambiente y herramientas. Cada bloque funciona
+              como una muestra breve del universo visual de la marca.
+            </p>
+          </div>
+
+          <div class="gallery-grid">
+            <article class="gallery-card gallery-card-large">
+              <img
+                src="assets/gallery-cut-01.svg"
+                alt="Retrato monocromatico de corte fade premium con barba definida"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="gallery-card-content">
+                <p class="gallery-card-tag">Lookbook / Signature Cut</p>
+                <h3>Fade bajo, barba cerrada y textura de alto control.</h3>
+                <p>
+                  Direccion limpia en laterales, transicion contenida y un acabado que
+                  se lee sobrio desde cualquier angulo.
+                </p>
+                <span class="gallery-card-link">Editorial finish</span>
+              </div>
+            </article>
+
+            <article class="gallery-card">
+              <img
+                src="assets/gallery-beard-02.svg"
+                alt="Detalle de barba premium con navaja y contorno preciso"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="gallery-card-content">
+                <p class="gallery-card-tag">Ritual / Beard Design</p>
+                <h3>Contorno exacto con lectura de mandibula.</h3>
+                <p>Precision visible, tension correcta y presencia inmediata.</p>
+                <span class="gallery-card-link">View detail</span>
+              </div>
+            </article>
+
+            <article class="gallery-card">
+              <img
+                src="assets/gallery-lounge-03.svg"
+                alt="Ambiente de barberia premium con espejos y luces tenues"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="gallery-card-content">
+                <p class="gallery-card-tag">Space / Private Lounge</p>
+                <h3>Un entorno de estudio con silencio visual.</h3>
+                <p>Luz controlada, materiales oscuros y composicion exclusiva.</p>
+                <span class="gallery-card-link">Night session</span>
+              </div>
+            </article>
+
+            <article class="gallery-card gallery-card-wide">
+              <img
+                src="assets/gallery-tools-04.svg"
+                alt="Herramientas de barberia premium presentadas como mockup editorial"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="gallery-card-content">
+                <p class="gallery-card-tag">Toolkit / Precision</p>
+                <h3>Instrumental premium para detalle, estructura y mantenimiento.</h3>
+                <p>
+                  Navaja, acero, producto y organizacion tecnica presentados como una
+                  extension natural de la identidad.
+                </p>
+                <span class="gallery-card-link">Tools selection</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact-section" id="contacto">
+        <div class="container contact-shell">
+          <div class="section-heading contact-heading">
+            <p class="section-kicker">Hora / Ubicacion / Contacto</p>
+            <h2>Coordenadas claras para reservar sin friccion.</h2>
+            <p class="services-intro">
+              Informacion directa, limpia y visible. Todo organizado para que la
+              experiencia se sienta precisa antes incluso de entrar al estudio.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <article class="contact-card">
+              <div class="contact-card-head">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="8" />
+                    <path d="M12 7.5V12L15.2 14" />
+                  </svg>
+                </span>
+                <div>
+                  <p class="contact-label">Horario</p>
+                  <h3>Agenda controlada</h3>
+                </div>
+              </div>
+
+              <div class="contact-list">
+                <div class="contact-item">
+                  <span>Lunes a viernes</span>
+                  <strong>10:00 - 21:00</strong>
+                </div>
+                <div class="contact-item">
+                  <span>Sabados</span>
+                  <strong>11:00 - 19:00</strong>
+                </div>
+                <div class="contact-item">
+                  <span>Domingos</span>
+                  <strong>Solo sesiones privadas</strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="contact-card">
+              <div class="contact-card-head">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M6.8 7.5H9.4L10.8 11L9.3 12.7C10.2 14.5 11.6 15.8 13.5 16.8L15.2 15.3L18.5 16.6V19.2C18.5 20 17.8 20.7 17 20.6C14.1 20.3 11.4 19 9.2 16.8C7 14.6 5.7 11.9 5.4 9C5.3 8.2 6 7.5 6.8 7.5Z" />
+                  </svg>
+                </span>
+                <div>
+                  <p class="contact-label">Contacto</p>
+                  <h3>Respuesta directa</h3>
+                </div>
+              </div>
+
+              <div class="contact-links">
+                <a class="contact-link" href="tel:+59894200021">
+                  <span>Telefono</span>
+                  <strong>+598 94 200 021</strong>
+                </a>
+                <a class="contact-link" href="mailto:reservas@barberianoir.com">
+                  <span>Email</span>
+                  <strong>reservas@barberianoir.com</strong>
+                </a>
+                <a class="contact-link" href="https://instagram.com" target="_blank" rel="noreferrer">
+                  <span>Instagram</span>
+                  <strong>@barberianoir.studio</strong>
+                </a>
+              </div>
+            </article>
+
+            <article class="contact-card">
+              <div class="contact-card-head">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 20C15.5 15.8 18 12.8 18 9.8C18 6.6 15.3 4 12 4C8.7 4 6 6.6 6 9.8C6 12.8 8.5 15.8 12 20Z" />
+                    <circle cx="12" cy="10" r="2.2" />
+                  </svg>
+                </span>
+                <div>
+                  <p class="contact-label">Ubicacion / Reserva</p>
+                  <h3>Acceso privado y simple</h3>
+                </div>
+              </div>
+
+              <div class="contact-location">
+                <p>
+                  Studio Noir, Av. Italia 2847, Montevideo. Acceso por cita para
+                  mantener una experiencia sobria y sin saturacion visual.
+                </p>
+                <a class="contact-map-link" href="#reservas">Solicitar reserva premium</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div class="footer-top">
+          <div class="footer-brand-block">
+            <a class="footer-brand" href="#inicio" aria-label="Ir al inicio">
+              <span class="brand-mark">BN</span>
+              <span class="brand-copy">
+                <strong>Barberia Noir</strong>
+                <small>Precision Grooming</small>
+              </span>
+            </a>
+            <p class="footer-description">
+              Barberia premium con direccion editorial, ritual sobrio y una lectura
+              masculina pensada para presencia, precision y permanencia visual.
+            </p>
+            <a class="footer-cta" href="#reservas">Reservar sesion</a>
+          </div>
+
+          <div class="footer-column">
+            <p class="footer-title">Contacto</p>
+            <div class="footer-links">
+              <a href="tel:+59894200021">+598 94 200 021</a>
+              <a href="mailto:reservas@barberianoir.com">reservas@barberianoir.com</a>
+              <span>Av. Italia 2847, Montevideo</span>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <p class="footer-title">Enlaces</p>
+            <div class="footer-links">
+              <a href="#servicios">Servicios</a>
+              <a href="#estilo">Marca</a>
+              <a href="#destacados">Destacados</a>
+              <a href="#contacto">Contacto</a>
+            </div>
+          </div>
+
+          <div class="footer-column footer-newsletter">
+            <p class="footer-title">Newsletter ficticio</p>
+            <p class="footer-note">
+              Suscripcion editorial de muestra para novedades privadas y sesiones
+              especiales.
+            </p>
+            <form class="newsletter-form" action="#">
+              <label class="sr-only" for="newsletter-email">Correo electronico</label>
+              <input
+                id="newsletter-email"
+                name="newsletter-email"
+                type="email"
+                placeholder="correo@ejemplo.com"
+              >
+              <button type="button">Unirme</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>Barberia Noir / Landing conceptual en HTML, CSS y JavaScript vanilla.</p>
+          <a href="#inicio">Volver arriba</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
